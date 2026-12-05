@@ -60,7 +60,7 @@ def open_admin_dashboard():
     dash.geometry("800x700")
     dash.configure(bg="#FFF8F0")
     
-    dash.logo = tk.PhotoImage(file="C:/Users/jvnbo/OneDrive/Desktop/Ammu/icons for proj/small.png")
+    dash.logo = tk.PhotoImage(file="path/to/small.png")
     
     header_frame = tk.Frame(dash, bg="#FFF8F0", padx=20, pady=20)
     header_frame.pack(fill=tk.X, pady=(20, 10), padx=30)
@@ -327,7 +327,7 @@ def user_branch():
     user.title("User Dashboard")
     user.geometry("500x400")
     user.configure(bg="#FFF8F0")
-    user.logo = tk.PhotoImage(file="C:/Users/jvnbo/OneDrive/Desktop/Ammu/icons for proj/small.png")
+    user.logo = tk.PhotoImage(file="path/to/small.png")
     
     header_frame = tk.Frame(user, bg="#FFF8F0", padx=20, pady=20)
     header_frame.pack(fill=tk.X, pady=(20, 10), padx=30)
@@ -465,7 +465,7 @@ root.geometry('600x700')
 root.configure(bg="#f5f5f5")
 
 
-logo = tk.PhotoImage(file="C:/Users/jvnbo/OneDrive/Desktop/Ammu/icons for proj/hearts.png")
+logo = tk.PhotoImage(file="path/to/hearts.png")
 
 root.option_add("*Font", "Calibri 12")
 root.option_add("*Label.Font", "Calibri 12")
